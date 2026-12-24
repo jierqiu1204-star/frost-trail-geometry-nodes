@@ -10,7 +10,7 @@
 
 ```text
 CHECK Blender 5.3.1 Python 3.13.13 Darwin arm64
-CHECK source GT_23843.blend 7e44079227f5d46295fe07be6b49b34c7b4b47bc64c514c96a255b4ab5fc292c
+CHECK source GT_23843.blend db7aa6bf78a055433923f2527b73c6fadcfa76db4081ce937ca42a8c4d7cca52
 CHECK missing external files = 0; external dependencies = 0; executable text blocks = 0
 CHECK node groups 8 nodes 241 links 331 materials 61 cameras 5
 CHECK units METRIC 1.0 engine CYCLES device CPU threads 1
@@ -33,6 +33,8 @@ CHECK seed change / restore, density, slope, mix, scale, jitter and ground cover
 CHECK curve translated +3.5 m, valid trees 109 distance error m 3e-06
 CHECK restored original transforms and species; source hash unchanged: PASS
 ```
+
+工程采用 Blender 兼容的分段 Zstandard 无损压缩。渲染时的工程和交付工程解压后逐字节相同。解压后的数据为 58,251,430 字节，SHA-256 为 `b21b2b112c5c28b3bb1ef7dabaf560213ad4d5d8a1c6870063cce09c5db8746e`。上方 CHECK source 为直接下载所得文件的摘要。五张图仅调整了 PNG 存储压缩率，像素、尺寸和色彩信息不变。
 
 ## 如何看结果
 
